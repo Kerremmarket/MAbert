@@ -1,0 +1,74 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Cache
+.cache/
+*.cache
+
+# Local data and large artifacts
+# Keep small samples; ignore bulk datasets and outputs
+voice-kaan/data/recordings_v2/**
+voice-kaan/data/pdfs/**
+__MACOSX/**
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Generated transcripts/outputs (retain source code and small configs)
+voice-kaan/speech-text-align/data/whisper_transcripts_v2/**
+voice-kaan/speech-text-align/misc/outputs/**
+voice-kaan/speech-text-align/misc/outputs1/**
+voice-kaan/speech-text-align/all_matched.csv
+voice-kaan/speech-text-align/matched_data.csv
+voice-kaan/speech-text-align/result.csv
+voice-kaan/speech-text-align/result.txt
+voice-kaan/speech-text-align/speech_output.json
+voice-kaan/speech-text-align/transcript.json
+voice-kaan/speech-text-align/*.png
+voice-kaan/speech-text-align/*.ipynb
+voice-kaan/speech-text-align/notebooks/**
+voice-kaan/speech-text-align/tests/**/ipynb/**
+
+# Checkpoint or temp files
+*.tmp
+*.temp
+*.bak
+*~
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Cursor/agent artifacts
+.cursor/
+.agent-tools/
+

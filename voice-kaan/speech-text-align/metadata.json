@@ -1,0 +1,225 @@
+{
+    "pdf_path": "data/sampledata/2012/1/SALESFORCE.COM, INC. FQ2 2013 EARNINGS CALL AUG 23, 2012.pdf",
+    "year": 2012,
+    "font_group": 1,
+    "font_dict": {
+        "speech_font": "EAAAAA+Verdana",
+        "person_font": "EAAAAB+Verdana-Bold",
+        "title_font": "EAAAAC+Verdana-Italic",
+        "person_font_size": 10,
+        "speech_font_size": 10,
+        "title_font_size": 10
+    },
+    "people": [
+        {
+            "name": "David Havlek",
+            "title": "Unknown",
+            "title_from_call_participants": null,
+            "call_participant_page_top_coord": 138.42500107,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "DavidHavlek",
+            "is_executive": true,
+            "is_analyst": false,
+            "is_attendee": false
+        },
+        {
+            "name": "Brad Alan Zelnick",
+            "title": "Macquarie Research",
+            "title_from_call_participants": "Macquarie Research",
+            "call_participant_page_top_coord": 298.90500060999995,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "BradAlanZelnick",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Walter H Pritchard",
+            "title": "Citigroup Inc, Research Division",
+            "title_from_call_participants": "Citigroup Inc, Research Division",
+            "call_participant_page_top_coord": 479.31498901,
+            "call_participant_page_x_coord": 216.0,
+            "call_participant_page_string_wo_space": "WalterHPritchard",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Jason Maynard",
+            "title": "Wells Fargo Securities, LLC, Research Division",
+            "title_from_call_participants": "Wells Fargo Securities, LLC,",
+            "call_participant_page_top_coord": 479.31498901,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "JasonMaynard",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Thomas Michael Roderick",
+            "title": "Stifel, Nicolaus & Company, Incorporated, Research Division",
+            "title_from_call_participants": "Stifel, Nicolaus & Company,",
+            "call_participant_page_top_coord": 431.38499634,
+            "call_participant_page_x_coord": 216.0,
+            "call_participant_page_string_wo_space": "ThomasMichaelRoderick",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Raimo Lenschow",
+            "title": "Barclays PLC, Research Division",
+            "title_from_call_participants": "Barclays PLC, Research Division",
+            "call_participant_page_top_coord": 611.795,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "RaimoLenschow",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Brendan John Barnicle",
+            "title": "Pacific Crest Securities, Inc., Research Division",
+            "title_from_call_participants": "Pacific Crest Securities, Inc.,",
+            "call_participant_page_top_coord": 335.52499573,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "BrendanJohnBarnicle",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Karl Emil Keirstead",
+            "title": "BMO Capital Markets U.S.",
+            "title_from_call_participants": "BMO Capital Markets U.S.",
+            "call_participant_page_top_coord": 527.2450122099999,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "KarlEmilKeirstead",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Operator",
+            "title": "Unknown",
+            "title_from_call_participants": null,
+            "call_participant_page_top_coord": 0,
+            "call_participant_page_x_coord": 0,
+            "call_participant_page_string_wo_space": "",
+            "is_executive": false,
+            "is_analyst": false,
+            "is_attendee": false
+        },
+        {
+            "name": "Adam Hathaway Holt",
+            "title": "Morgan Stanley, Research Division",
+            "title_from_call_participants": "Morgan Stanley, Research Divisio",
+            "call_participant_page_top_coord": 262.28500549,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "AdamHathawayHolt",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Robert Paul Breza",
+            "title": "RBC Capital Markets, LLC, Research Division",
+            "title_from_call_participants": "RBC Capital Markets, LLC,",
+            "call_participant_page_top_coord": 289.55999999999995,
+            "call_participant_page_x_coord": 216.0,
+            "call_participant_page_string_wo_space": "RobertPaulBreza",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Heather Anne Bellini",
+            "title": "Goldman Sachs Group Inc., Research Division",
+            "title_from_call_participants": "Goldman Sachs Group Inc.,",
+            "call_participant_page_top_coord": 431.38499634,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "HeatherAnneBellini",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Terrell Frederick Tillman",
+            "title": "Raymond James & Associates, Inc., Research Division",
+            "title_from_call_participants": "Raymond James & Associates, Inc.,",
+            "call_participant_page_top_coord": 335.52499573,
+            "call_participant_page_x_coord": 216.0,
+            "call_participant_page_string_wo_space": "TerrellFrederickTillman",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Kasthuri Gopalan Rangan",
+            "title": "BofA Merrill Lynch, Research Division",
+            "title_from_call_participants": "BofA Merrill Lynch, Research",
+            "call_participant_page_top_coord": 563.86500732,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "KasthuriGopalanRangan",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Richard G. Sherlund",
+            "title": "Nomura Securities Co. Ltd., Research Division",
+            "title_from_call_participants": "Nomura Securities Co. Ltd.,",
+            "call_participant_page_top_coord": 241.62999968999998,
+            "call_participant_page_x_coord": 216.0,
+            "call_participant_page_string_wo_space": "RichardG.Sherlund",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Brent John Thill",
+            "title": "UBS Investment Bank, Research Division",
+            "title_from_call_participants": "UBS Investment Bank, Research",
+            "call_participant_page_top_coord": 383.45500365999993,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "BrentJohnThill",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Marc R. Benioff",
+            "title": "Co-founder, Chairman & CEO",
+            "title_from_call_participants": "Co-founder, Chairman & CEO",
+            "call_participant_page_top_coord": 200.3549975599999,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "MarcR.Benioff",
+            "is_executive": true,
+            "is_analyst": false,
+            "is_attendee": false
+        },
+        {
+            "name": "Thomas Ernst",
+            "title": "Deutsche Bank AG, Research Division",
+            "title_from_call_participants": "Deutsche Bank AG, Research",
+            "call_participant_page_top_coord": 383.45500365999993,
+            "call_participant_page_x_coord": 216.0,
+            "call_participant_page_string_wo_space": "ThomasErnst",
+            "is_executive": false,
+            "is_analyst": true,
+            "is_attendee": false
+        },
+        {
+            "name": "Graham V. Smith",
+            "title": "Former Executive Vice President",
+            "title_from_call_participants": "Former Executive Vice President",
+            "call_participant_page_top_coord": 163.73499862999995,
+            "call_participant_page_x_coord": 37.0,
+            "call_participant_page_string_wo_space": "GrahamV.Smith",
+            "is_executive": true,
+            "is_analyst": false,
+            "is_attendee": false
+        }
+    ],
+    "num_words": 8413
+}
